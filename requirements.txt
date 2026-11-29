@@ -1,0 +1,8 @@
+flask
+werkzeug
+pyPDF2
+ollama
+sentence-transformers
+langchain-text-splitters
+chromadb
+gunicorn

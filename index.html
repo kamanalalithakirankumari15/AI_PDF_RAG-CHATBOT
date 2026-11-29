@@ -1,0 +1,191 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI PDF RAG Chatbot</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef2ff;
+            color: #1e293b;
+        }
+
+        header {
+            background: #1e40af;
+            color: white;
+            padding: 22px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+        }
+
+        header p {
+            margin-bottom: 0;
+            color: #dbeafe;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000012;
+        }
+
+        h2 {
+            color: #1e40af;
+            margin-top: 0;
+        }
+
+        input[type="file"],
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            margin: 12px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        .answer {
+            background: #eff6ff;
+            padding: 18px;
+            border-left: 4px solid #2563eb;
+            border-radius: 7px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+
+        .pdf-text {
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 7px;
+            max-height: 250px;
+            overflow-y: auto;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🤖 AI PDF RAG Chatbot</h1>
+    <p>Upload your PDF and ask questions using AI</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📄 Upload PDF</h2>
+
+        <form action="/upload" method="POST"
+              enctype="multipart/form-data">
+
+            <input type="file"
+                   name="pdf_file"
+                   accept=".pdf"
+                   required>
+
+            <button type="submit">Upload PDF</button>
+
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>💬 Ask Your Question</h2>
+
+        <form action="/ask" method="POST">
+
+            <input type="text"
+                   name="question"
+                   placeholder="Type your question here..."
+                   required>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <form action="/clear" method="post">
+            <button type="submit">Clear Chat</button>
+        </form>
+
+        {% if chat_history %}
+    <div class="card">
+    <h2>🕘 Chat History</h2>
+
+    {% for chat in chat_history %}
+        <div class="answer">
+            <p><strong>Question:</strong></p>
+            <p>{{ chat.question }}</p>
+
+            <p><strong>AI Answer:</strong></p>
+            <p>{{ chat.answer }}</p>
+        </div>
+        <br>
+    {% endfor %}
+
+    <form action="/clear" method="post">
+        <button type="submit">Clear Chat </button>
+    </form>
+</div>
+{% endif %}
+ 
+    </div>
+
+    {% if pdf_text is defined %}
+    <div class="card">
+        <h2>📚 Extracted PDF Text</h2>
+
+        {% if pdf_text %}
+            <div class="pdf-text">{{ pdf_text }}</div>
+        {% else %}
+            <p>No readable text found in this PDF.</p>
+        {% endif %}
+    </div>
+    {% endif %}
+
+</div>
+
+<footer>
+    AI PDF Chatbot | Python Flask | RAG | ChromaDB | Ollama
+</footer>
+
+</body>
+</html>

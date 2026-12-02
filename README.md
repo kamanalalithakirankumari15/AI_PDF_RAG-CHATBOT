@@ -75,3 +75,13 @@ The AI PDF RAG Chatbot works through the following steps:
 - The system searches for relevant information.
 - Ollama generates an AI-based answer.
 - The answer is displayed on the web page.
+## Features
+
+- PDF document upload
+- Automatic text extraction
+- Text chunking
+- Semantic search
+- AI-powered question answering
+- Chat history
+- Clear chat option
+- Local AI model integration using Ollama

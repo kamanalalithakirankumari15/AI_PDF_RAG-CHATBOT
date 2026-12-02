@@ -85,3 +85,15 @@ The AI PDF RAG Chatbot works through the following steps:
 - Chat history
 - Clear chat option
 - Local AI model integration using Ollama
+## Technologies Used
+
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+- PyPDF2
+- LangChain
+- Sentence Transformers
+- ChromaDB
+- Ollama (Llama 3.2)

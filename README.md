@@ -55,3 +55,14 @@ Project demo video is available for review.
 - **Source Code:** https://github.com/kamanalalithakirankumari15/AI_PDF_RAG-CHATBOT
 - **Demo Videos:** See the Demo Videos section above.
 - **Live Deployment:** Pending
+## Project Architecture
+
+The AI PDF RAG Chatbot works through the following steps:
+
+1. **PDF Upload** – User uploads a PDF document.
+2. **Text Extraction** – PyPDF2 extracts text from the PDF.
+3. **Text Splitting** – LangChain splits the text into smaller chunks.
+4. **Embeddings** – Sentence Transformers converts text into embeddings.
+5. **Vector Storage** – ChromaDB stores document embeddings.
+6. **Retrieval** – Relevant text is retrieved based on the user's question.
+7. **AI Response** – Ollama Llama 3.2 generates the answer using the retrieved context.

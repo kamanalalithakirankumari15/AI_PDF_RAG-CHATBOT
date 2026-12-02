@@ -97,3 +97,20 @@ The AI PDF RAG Chatbot works through the following steps:
 - Sentence Transformers
 - ChromaDB
 - Ollama (Llama 3.2)
+## How to Run Locally
+
+1. Clone the repository.
+2. Create a virtual environment.
+3. Install dependencies using:
+
+   pip install -r requirements.txt
+
+4. Install Ollama and download the Llama 3.2 model:
+
+   ollama pull llama3.2:3b
+
+5. Start the Flask application:
+
+   python app.py
+
+6. Open http://127.0.0.1:5000 in your browser.

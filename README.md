@@ -66,3 +66,12 @@ The AI PDF RAG Chatbot works through the following steps:
 5. **Vector Storage** – ChromaDB stores document embeddings.
 6. **Retrieval** – Relevant text is retrieved based on the user's question.
 7. **AI Response** – Ollama Llama 3.2 generates the answer using the retrieved context.
+
+## Project Workflow
+
+- Start the Flask application.
+- Upload a PDF document.
+- Ask questions related to the uploaded PDF.
+- The system searches for relevant information.
+- Ollama generates an AI-based answer.
+- The answer is displayed on the web page.

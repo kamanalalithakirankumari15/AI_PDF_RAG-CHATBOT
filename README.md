@@ -48,4 +48,10 @@ Project demo video is available for review.
 ## Demo Videos
 
 - [Demo Video 1](https://drive.google.com/file/d/1xnKgFzIweSuMFuDSK-e4mj50AXnx4gCS/view?usp=sharing)
-- [Demo Video 2](https://drive.google.com/file/d/1HjMHgy1plqQmyKQ3yMUPXHfBqEptyEKc/view?usp=sharing) 
+- [Demo Video 2](https://drive.google.com/file/d/1HjMHgy1plqQmyKQ3yMUPXHfBqEptyEKc/view?usp=sharing)
+
+- ## Project Links
+
+- **Source Code:** https://github.com/kamanalalithakirankumari15/AI_PDF_RAG-CHATBOT
+- **Demo Videos:** See the Demo Videos section above.
+- **Live Deployment:** Pending

@@ -45,3 +45,7 @@ Ollama must be installed and running locally. This version is designed for local
 ## Demo Video
 
 Project demo video is available for review.
+## Demo Videos
+
+- [Demo Video 1](https://drive.google.com/file/d/1xnKgFzIweSuMFuDSK-e4mj50AXnx4gCS/view?usp=sharing)
+- [Demo Video 2](https://drive.google.com/file/d/1HjMHgy1plqQmyKQ3yMUPXHfBqEptyEKc/view?usp=sharing) 

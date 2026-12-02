@@ -42,3 +42,6 @@ Run Locally
 Note
 
 Ollama must be installed and running locally. This version is designed for local development. Cloud deployment requires a suitable hosted model or inference service.
+## Demo Video
+
+Project demo video is available for review.
